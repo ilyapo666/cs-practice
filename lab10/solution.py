@@ -15,3 +15,10 @@ def replace_rectangle(matrix: list[list[float]], row_start: int, row_stop: int, 
 def matrix_vector_product(matrix: list[list[float]], vector: list[float]) -> list[float]:
 
     return (np.asarray(matrix) @ np.asarray(vector)).tolist()
+def matrix_multiply(left: list[list[float]], right: list[list[float]]) -> list[list[float]]:
+
+    return (np.asarray(left) @ np.asarray(right)).tolist()
+
+def transpose_matrix(matrix: list[list[float]]) -> list[list[float]]:
+
+    return np.asarray(matrix).T.tolist()
